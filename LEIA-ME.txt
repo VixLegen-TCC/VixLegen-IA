@@ -1,0 +1,38 @@
+ATUALIZACAO DO RAG JURIDICO - V2
+
+Arquivos incluídos:
+- app/documents.py: divisão que reconhece cabeçalhos de artigos e evita que um trecho atravesse o limite entre artigos.
+- app/store.py: migração não destrutiva do SQLite e busca híbrida (similaridade + palavras-chave).
+- app/service.py: envia o texto da pergunta para a busca híbrida e inclui seção/pontuações no diagnóstico e contexto.
+- chat.py: exibe seção e pontuações das fontes no terminal.
+
+COMO APLICAR
+1. Feche o chat.py e pare o servidor FastAPI, se estiver rodando.
+2. Faça uma cópia de segurança da pasta app e do banco SQLite (por padrão, data/juridico.sqlite3). Se você definiu RAG_DB_PATH no ambiente, faça backup do caminho configurado.
+3. Extraia o conteúdo deste pacote para a pasta raiz do projeto, mantendo a estrutura app/.
+   Exemplo: rag-juridico-ollama/app/documents.py
+4. O pacote também contém chat.py na raiz; substitua o seu para visualizar as pontuações no terminal.
+5. Não substitua config.py. As configurações atuais continuam válidas.
+6. Abra o terminal na pasta raiz do projeto e execute novamente:
+      python chat.py
+7. Reindexe cada documento com /add. Para a Constituição:
+      /add "docs/cf.pdf"
+
+IMPORTANTE SOBRE A REINDEXACAO
+- O banco SQLite NÃO é apagado.
+- Na primeira ingestão após a atualização, a versão do divisor mudou; por isso, /add vai processar o arquivo novamente mesmo que ele já exista.
+- Se você tiver outros documentos, execute /add para cada um deles.
+- O modelo de embeddings precisa continuar sendo o mesmo usado no índice atual.
+
+TESTES SUGERIDOS
+1. /add "docs/cf.pdf"
+2. O que são direitos civis?
+3. Quais direitos e deveres individuais e coletivos aparecem no artigo 5º?
+4. Quais direitos sociais aparecem no artigo 6º?
+5. /docs
+
+O QUE OBSERVAR
+- As fontes agora podem exibir seção (por exemplo, Art. 5º), similaridade semântica,
+  pontuação híbrida e correspondência lexical.
+- A pontuação híbrida é um sinal de ordenação, não uma probabilidade de a resposta estar correta.
+- O sistema continua limitado ao conteúdo efetivamente extraído e indexado.

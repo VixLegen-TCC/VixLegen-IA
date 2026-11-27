@@ -1,0 +1,24 @@
+test_auth_origin_host_and_size (test_v5.ApiTests.test_auth_origin_host_and_size) ... ok
+test_bad_upload (test_v5.ApiTests.test_bad_upload) ... ok
+test_concurrent_busy (test_v5.ApiTests.test_concurrent_busy) ... ok
+test_error_no_history_no_leak (test_v5.ApiTests.test_error_no_history_no_leak) ... Requisição e133012b-ad34-4cc7-b937-cbd69c057c6a: ollama_indisponivel (ConnectionError)
+Stream 4499f998-8c31-4346-b4af-f953f6b24b11: ollama_indisponivel (ConnectionError)
+ok
+test_health_documents_normas (test_v5.ApiTests.test_health_documents_normas) ... ok
+test_history_bound (test_v5.ApiTests.test_history_bound) ... ok
+test_ingest_reset_memory (test_v5.ApiTests.test_ingest_reset_memory) ... ok
+test_input_validation (test_v5.ApiTests.test_input_validation) ... ok
+test_openapi (test_v5.ApiTests.test_openapi) ... ok
+test_reset_delete (test_v5.ApiTests.test_reset_delete) ... ok
+test_session_isolation_and_followup (test_v5.ApiTests.test_session_isolation_and_followup) ... ok
+test_stream_general (test_v5.ApiTests.test_stream_general) ... ok
+test_stream_legal_final_matches_deltas (test_v5.ApiTests.test_stream_legal_final_matches_deltas) ... ok
+test_stream_transcription_no_callback (test_v5.ApiTests.test_stream_transcription_no_callback) ... ok
+test_truncated_not_saved (test_v5.ApiTests.test_truncated_not_saved) ... ok
+test_ttl_capacity_busy (test_v5.SessionTests.test_ttl_capacity_busy) ... ok
+test_unavailable_probe (test_v5.SessionTests.test_unavailable_probe) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 0.468s
+
+OK

@@ -1,0 +1,27 @@
+test_auth_origin_host_and_size (test_historico_api.HistoricoTests.test_auth_origin_host_and_size) ... ok
+test_bad_upload (test_historico_api.HistoricoTests.test_bad_upload) ... ok
+test_concurrent_busy (test_historico_api.HistoricoTests.test_concurrent_busy) ... ok
+test_error_no_history_no_leak (test_historico_api.HistoricoTests.test_error_no_history_no_leak) ... Requisição ac6dc072-edda-40c6-8a05-13e4ac7dceb6: ollama_indisponivel (ConnectionError)
+Stream 9bb5390d-ebb8-4fbe-8ed3-48adac92a879: ollama_indisponivel (ConnectionError)
+ok
+test_health_documents_normas (test_historico_api.HistoricoTests.test_health_documents_normas) ... ok
+test_history_bound (test_historico_api.HistoricoTests.test_history_bound) ... ok
+test_ingest_reset_memory (test_historico_api.HistoricoTests.test_ingest_reset_memory) ... ok
+test_input_validation (test_historico_api.HistoricoTests.test_input_validation) ... ok
+test_openapi (test_historico_api.HistoricoTests.test_openapi) ... ok
+test_persisted_auth (test_historico_api.HistoricoTests.test_persisted_auth) ... ok
+test_persisted_gpu_busy (test_historico_api.HistoricoTests.test_persisted_gpu_busy) ... ok
+test_persisted_limit (test_historico_api.HistoricoTests.test_persisted_limit) ... ok
+test_persisted_no_memory_leak (test_historico_api.HistoricoTests.test_persisted_no_memory_leak) ... ok
+test_persisted_restore (test_historico_api.HistoricoTests.test_persisted_restore) ... ok
+test_reset_delete (test_historico_api.HistoricoTests.test_reset_delete) ... ok
+test_session_isolation_and_followup (test_historico_api.HistoricoTests.test_session_isolation_and_followup) ... ok
+test_stream_general (test_historico_api.HistoricoTests.test_stream_general) ... ok
+test_stream_legal_final_matches_deltas (test_historico_api.HistoricoTests.test_stream_legal_final_matches_deltas) ... ok
+test_stream_transcription_no_callback (test_historico_api.HistoricoTests.test_stream_transcription_no_callback) ... ok
+test_truncated_not_saved (test_historico_api.HistoricoTests.test_truncated_not_saved) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 0.660s
+
+OK

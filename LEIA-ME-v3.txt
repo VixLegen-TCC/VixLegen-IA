@@ -1,0 +1,35 @@
+ATUALIZACAO RAG JURIDICO - V3
+
+O QUE ESTA CORRIGIDO
+- A busca lexical deixou de converter "direitos civis" em "direito civil".
+- A busca passa a preservar a forma exata das palavras juridicas, evitando confundir singular/plural quando isso muda o sentido.
+- A cobertura lexical usa peso igual por termo. Uma palavra rara isolada nao gera mais pontuacao quase perfeita.
+- A busca por "direitos civis" ganha uma expansao contextual para "individuais" e "coletivos", ajudando a recuperar o titulo do Art. 5º da Constituicao.
+- O prompt juridico agora diferencia explicitamente "direitos civis" de "direito civil" e impede usar o Art. 22, I, como definicao de direitos civis.
+
+ARQUIVOS INCLUIDOS
+- app/store.py
+- app/service.py
+
+COMO APLICAR
+1. Feche o chat e o servidor FastAPI, se estiverem rodando.
+2. Faca backup dos arquivos atuais app/store.py e app/service.py.
+3. Extraia o ZIP na raiz do projeto rag-juridico-ollama, mantendo a pasta app/.
+4. Substitua os dois arquivos quando o Windows perguntar.
+5. Execute novamente: python chat.py
+
+REINDEXACAO
+Nao precisa reindexar a Constituicao nesta versao. O texto dos trechos e os embeddings nao mudaram; esta atualizacao altera somente a busca e as instrucoes de resposta.
+
+TESTES
+1. O que sao direitos civis?
+2. Quais direitos e deveres individuais e coletivos estao previstos no artigo 5º?
+3. Quais direitos sociais estao previstos no artigo 6º?
+
+O QUE ESPERAR
+- Na primeira pergunta, o Art. 5º deve aparecer antes do Art. 22.
+- O Art. 22, I, nao deve ser usado como definicao de direitos civis: ali, "direito civil" aparece como materia de competencia legislativa da Uniao.
+- A pontuacao e um sinal de ordenacao, nao uma probabilidade de acerto.
+
+OBSERVACAO
+O pacote foi validado com compilacao Python e testes locais sinteticos da busca. Nao foi executado contra o Ollama nem contra o PDF do usuario; confirme o comportamento no terminal.

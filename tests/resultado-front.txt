@@ -1,0 +1,10 @@
+test_accounts (__main__.FrontTests.test_accounts) ... ok
+test_late (__main__.FrontTests.test_late) ... ok
+test_multiple (__main__.FrontTests.test_multiple) ... ok
+test_rename_delete (__main__.FrontTests.test_rename_delete) ... ok
+test_reopen (__main__.FrontTests.test_reopen) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 2.804s
+
+OK

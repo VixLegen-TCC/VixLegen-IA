@@ -1,0 +1,42 @@
+
+# Ambiente virtual
+.venv/
+venv/
+
+# Cache Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Credenciais
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+
+# Banco de dados
+data/
+*.sqlite
+*.sqlite3
+*.sqlite3-*
+*.db
+
+# Documentos privados
+docs/
+uploads/
+
+# Modelos
+models/
+*.gguf
+
+# Backups e logs
+backups/
+backup*/
+logs/
+*.log
+*.zip
+
+# IDE
+.vscode/
+.idea/
